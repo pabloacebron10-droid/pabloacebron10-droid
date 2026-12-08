@@ -1,56 +1,25 @@
-<h1 align="center">
-  Pablo Acebrón 👋
-</h1>
+# Pablo Acebrón
 
-<div align="center">
-  <img src="https://media.giphy.com/media/26tPplGWjN0xLybiU/giphy.gif" width="40%" height="40%">
-</div>
+Desarrollo software dirigiendo agentes de IA, con automatización y pruebas. Estudio 2.º de Desarrollo de Aplicaciones Multiplataforma (DAM) y vengo de la ciencia del ejercicio y el deporte.
 
-<hr>
+## Proyectos
 
-### Sobre mí 💼
+- **[OfiGremio](https://github.com/pabloacebron10-droid/ofigremio-descarga)**: sistema de gestión para autónomos. Empezó como aplicación local y hoy funciona en la nube, desde el navegador.
+- **[dam_proyect](https://github.com/pabloacebron10-droid/dam_proyect)**: aplicación para Android y web con Flutter y Firebase. Acceso con Google, mapas, GPS real y fotos. [Versión publicada](https://proyectodam-56a61.web.app).
+- **[space_collector](https://github.com/pabloacebron10-droid/space_collector)**: videojuego arcade 2D en Java Swing.
+- **[Sudoku_solver](https://github.com/pabloacebron10-droid/Sudoku_solver)**: resolutor de sudokus en Python.
+- **[Motor-de-Combate-RPG](https://github.com/pabloacebron10-droid/Motor-de-Combate-RPG)**: motor de combate por turnos en Java, orientado a objetos.
 
-Soy **Pablo Acebrón**, estudiante de **1º DAM** con enfoque en **Java, desarrollo backend y bases de datos**.  
-Mi objetivo: crear aplicaciones robustas y eficientes, aprendiendo buenas prácticas y optimizando cada línea de código.
+El resto de repositorios son ejercicios de clase de DAM.
 
-Mis áreas principales de interés:
-- Desarrollo Backend con **Java** y arquitectura orientada a objetos  
-- Bases de datos relacionales (**SQL, MySQL**) y diseño de esquemas  
-- Desarrollo de aplicaciones multiplataforma y gestión de datos  
-- Frontend básico con **HTML/CSS** para complementar mis proyectos  
+## Con qué trabajo
 
-<hr>
+Java · Python · Dart y Flutter · SQL y MySQL · Firebase · Git · desarrollo con agentes de IA (Claude Code)
 
-### Tecnologías y Herramientas ⚙️
+## Trabajo
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-00758F?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" />
-  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" />
-</p>
+Mi actividad profesional está en mi cuenta de trabajo: [itthree-coder](https://github.com/itthree-coder).
 
-<hr>
+## Contacto
 
-### Estadísticas en GitHub 📊
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=pabloacebron10-droid&show_icons=true&theme=tokyonight&hide_border=true&title_color=38bdae" alt="Mis estadísticas" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pabloacebron10-droid&layout=compact&theme=tokyonight&hide_border=true&title_color=38bdae" alt="Lenguajes más usados" />
-</p>
-
-<hr>
-
-### Contacto ✉️
-
-<p align="center">
-  <a href="mailto:pabloacebron10@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
+pabloacebron10@gmail.com
